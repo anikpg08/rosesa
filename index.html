@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rose of love</title>
+  <meta name="claude:search" content="An interactive 3D rose built from thousands of tiny glowing words, each one saying I Love You Somprity in one of 142 languages. Particles drift in from the dark, spiral into petals that bloom open layer by layer, and the finished pink rose turns slowly on a black background while the camera glides in to read single messages. Drag to turn it, scroll to zoom, and click it for a burst of words.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2214%22 r=%229%22 fill=%22%23ff4fa8%22/%3E%3Cpath d=%22M16 23v8%22 stroke=%22%2337c871%22 stroke-width=%222%22/%3E%3C/svg%3E">
+  <link rel="preload" href="data/translations.json" as="fetch" crossorigin>
+  <link rel="modulepreload" href="js/vendor/three.bundle.js">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" aria-label="Rose of love"></main>
+
+  <div id="loader" role="status" aria-live="polite">
+    <p id="loader-text">Gathering a thousand words…</p>
+    <div class="bar"><span id="loader-bar"></span></div>
+  </div>
+
+  <p id="message">One flower. A thousand languages. One feeling.</p>
+  <p id="stats" aria-live="off"></p>
+  <div id="focus" aria-live="polite"><p class="phrase"></p><p class="lang"></p></div>
+  <p id="hint">Drag to turn · Scroll or pinch to zoom · Tap the rose</p>
+
+  <nav id="controls" aria-label="Controls">
+    <button id="btn-skip" type="button" title="Skip to the finished rose (S)" aria-label="Skip to the finished rose">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l7 6-7 6zM14 6l7 6-7 6z"/></svg>
+    </button>
+    <button id="btn-music" type="button" title="Music (P)" aria-label="Background music" aria-pressed="false" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="slash" d="M3 3l18 18"/></svg>
+    </button>
+    <button id="btn-replay" type="button" title="Replay the formation (R)" aria-label="Replay the formation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5"/><path d="M4 4.5v4h4"/></svg>
+    </button>
+    <button id="btn-motion" type="button" title="Reduce motion (M)" aria-label="Reduce motion" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c2.5-4 5.5-4 9 0s6.5 4 9 0"/><path class="slash" d="M4 20L20 4"/></svg>
+    </button>
+    <button id="btn-fullscreen" type="button" title="Fullscreen (F)" aria-label="Fullscreen" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="enter" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="exit" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg>
+    </button>
+  </nav>
+
+  <section id="fallback" hidden>
+    <canvas aria-label="A flat rose drawn from the words “I Love You Somprity” in many languages"></canvas>
+    <p></p>
+  </section>
+
+  <noscript><p class="noscript">This rose is drawn with JavaScript. Please enable it to see a flower made of “I Love You Somprity” in 142 languages.</p></noscript>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

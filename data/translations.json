@@ -1,0 +1,871 @@
+{
+  "version": 1,
+  "description": "\"I Love You Somprity\" in many languages. Add entries here; see README.md. Entries with \"highlight\": true get a close-up.",
+  "translations": [
+    {
+      "language": "English",
+      "code": "en",
+      "text": "I Love You Somprity",
+      "script": "Latin",
+      "highlight": true
+    },
+    {
+      "language": "Bengali",
+      "code": "bn",
+      "text": "আমি তোমাকে ভালোবাসি সম্প্রীতি",
+      "script": "Bengali",
+      "highlight": true
+    },
+    {
+      "language": "Arabic",
+      "code": "ar",
+      "text": "أحبك يا سمبريتي",
+      "script": "Arabic",
+      "dir": "rtl",
+      "highlight": true
+    },
+    {
+      "language": "French",
+      "code": "fr",
+      "text": "Je t'aime, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Spanish",
+      "code": "es",
+      "text": "Te Amo, Somprity",
+      "script": "Latin",
+      "highlight": true
+    },
+    {
+      "language": "German",
+      "code": "de",
+      "text": "Ich liebe dich, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Italian",
+      "code": "it",
+      "text": "Ti amo, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Portuguese",
+      "code": "pt",
+      "text": "Eu te amo, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Japanese",
+      "code": "ja",
+      "text": "ソンプリティ、愛してる",
+      "script": "Han"
+    },
+    {
+      "language": "Korean",
+      "code": "ko",
+      "text": "솜프리티, 사랑해",
+      "script": "Hangul"
+    },
+    {
+      "language": "Chinese (Simplified)",
+      "code": "zh-Hans",
+      "text": "颂普丽蒂，我爱你",
+      "script": "Han"
+    },
+    {
+      "language": "Chinese (Traditional)",
+      "code": "zh-Hant",
+      "text": "頌普麗蒂，我愛你",
+      "script": "Han"
+    },
+    {
+      "language": "Cantonese",
+      "code": "yue",
+      "text": "頌普麗蒂，我愛你",
+      "script": "Han"
+    },
+    {
+      "language": "Turkish",
+      "code": "tr",
+      "text": "Seni seviyorum, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Russian",
+      "code": "ru",
+      "text": "Я тебя люблю, Сомприти",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Urdu",
+      "code": "ur",
+      "text": "میں تم سے محبت کرتا ہوں سمپریتی",
+      "script": "Arabic",
+      "dir": "rtl"
+    },
+    {
+      "language": "Persian",
+      "code": "fa",
+      "text": "دوستت دارم سمپریتی",
+      "script": "Arabic",
+      "dir": "rtl"
+    },
+    {
+      "language": "Hindi",
+      "code": "hi",
+      "text": "मैं तुमसे प्यार करता हूँ सम्प्रीति",
+      "script": "Devanagari"
+    },
+    {
+      "language": "Thai",
+      "code": "th",
+      "text": "ฉันรักคุณ ซมพริตี",
+      "script": "Thai"
+    },
+    {
+      "language": "Greek",
+      "code": "el",
+      "text": "Σ' αγαπώ, Σομπρίτι",
+      "script": "Greek"
+    },
+    {
+      "language": "Dutch",
+      "code": "nl",
+      "text": "Ik hou van jou, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Swedish",
+      "code": "sv",
+      "text": "Jag älskar dig, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Norwegian",
+      "code": "no",
+      "text": "Jeg elsker deg, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Danish",
+      "code": "da",
+      "text": "Jeg elsker dig, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Finnish",
+      "code": "fi",
+      "text": "Minä rakastan sinua, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Icelandic",
+      "code": "is",
+      "text": "Ég elska þig, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Faroese",
+      "code": "fo",
+      "text": "Eg elski teg, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Polish",
+      "code": "pl",
+      "text": "Kocham cię, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Czech",
+      "code": "cs",
+      "text": "Miluji tě, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Slovak",
+      "code": "sk",
+      "text": "Ľúbim ťa, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Hungarian",
+      "code": "hu",
+      "text": "Szeretlek, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Romanian",
+      "code": "ro",
+      "text": "Te iubesc, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Bulgarian",
+      "code": "bg",
+      "text": "Обичам те, Сомприти",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Ukrainian",
+      "code": "uk",
+      "text": "Я тебе кохаю, Сомпріті",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Belarusian",
+      "code": "be",
+      "text": "Я цябе кахаю, Сомпрыці",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Serbian",
+      "code": "sr",
+      "text": "Волим те, Сомприти",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Croatian",
+      "code": "hr",
+      "text": "Volim te, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Bosnian",
+      "code": "bs",
+      "text": "Volim te, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Slovenian",
+      "code": "sl",
+      "text": "Ljubim te, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Macedonian",
+      "code": "mk",
+      "text": "Те сакам, Сомприти",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Albanian",
+      "code": "sq",
+      "text": "Të dua, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Lithuanian",
+      "code": "lt",
+      "text": "Aš tave myliu, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Latvian",
+      "code": "lv",
+      "text": "Es tevi mīlu, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Estonian",
+      "code": "et",
+      "text": "Ma armastan sind, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Irish",
+      "code": "ga",
+      "text": "Tá grá agam duit, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Scottish Gaelic",
+      "code": "gd",
+      "text": "Tha gaol agam ort, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Welsh",
+      "code": "cy",
+      "text": "Rwy'n dy garu di, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Breton",
+      "code": "br",
+      "text": "Da garout a ran, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Cornish",
+      "code": "kw",
+      "text": "My a'th kar, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Manx",
+      "code": "gv",
+      "text": "Ta graih aym ort, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Scots",
+      "code": "sco",
+      "text": "A loue ye, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Basque",
+      "code": "eu",
+      "text": "Maite zaitut, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Catalan",
+      "code": "ca",
+      "text": "T'estimo, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Galician",
+      "code": "gl",
+      "text": "Quérote, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Occitan",
+      "code": "oc",
+      "text": "T'aimi, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Corsican",
+      "code": "co",
+      "text": "Ti tengu caru, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Sicilian",
+      "code": "scn",
+      "text": "Ti amu, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Neapolitan",
+      "code": "nap",
+      "text": "Te voglio bene, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Romansh",
+      "code": "rm",
+      "text": "Jau t'am, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Swiss German",
+      "code": "gsw",
+      "text": "I ha di gärn, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Luxembourgish",
+      "code": "lb",
+      "text": "Ech hunn dech gär, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "West Frisian",
+      "code": "fy",
+      "text": "Ik hâld fan dy, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Maltese",
+      "code": "mt",
+      "text": "Inħobbok, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Esperanto",
+      "code": "eo",
+      "text": "Mi amas vin, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Latin",
+      "code": "la",
+      "text": "Te amo, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Hebrew",
+      "code": "he",
+      "text": "אני אוהב אותך, סומפריטי",
+      "script": "Hebrew",
+      "dir": "rtl"
+    },
+    {
+      "language": "Yiddish",
+      "code": "yi",
+      "text": "איך האָב דיך ליב, סאָמפּריטי",
+      "script": "Hebrew",
+      "dir": "rtl"
+    },
+    {
+      "language": "Armenian",
+      "code": "hy",
+      "text": "Ես քեզ սիրում եմ, Սոմպրիտի",
+      "script": "Armenian"
+    },
+    {
+      "language": "Georgian",
+      "code": "ka",
+      "text": "მიყვარხარ, სომპრიტი",
+      "script": "Georgian"
+    },
+    {
+      "language": "Azerbaijani",
+      "code": "az",
+      "text": "Mən səni sevirəm, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Kazakh",
+      "code": "kk",
+      "text": "Мен сені сүйемін, Сомприти",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Uzbek",
+      "code": "uz",
+      "text": "Men seni sevaman, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Kyrgyz",
+      "code": "ky",
+      "text": "Мен сени сүйөм, Сомприти",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Tajik",
+      "code": "tg",
+      "text": "Ман туро дӯст медорам, Сомприти",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Turkmen",
+      "code": "tk",
+      "text": "Men seni söýýärin, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Tatar",
+      "code": "tt",
+      "text": "Мин сине яратам, Сомприти",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Mongolian",
+      "code": "mn",
+      "text": "Би чамд хайртай, Сомприти",
+      "script": "Cyrillic"
+    },
+    {
+      "language": "Pashto",
+      "code": "ps",
+      "text": "زه تا سره مینه لرم سمپریتي",
+      "script": "Arabic",
+      "dir": "rtl"
+    },
+    {
+      "language": "Sindhi",
+      "code": "sd",
+      "text": "مان توسان پيار ڪريان ٿو سمپريتي",
+      "script": "Arabic",
+      "dir": "rtl"
+    },
+    {
+      "language": "Kurdish (Kurmanji)",
+      "code": "kmr",
+      "text": "Ez ji te hez dikim, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Kurdish (Sorani)",
+      "code": "ckb",
+      "text": "خۆشمدەوێیت سەمپریتی",
+      "script": "Arabic",
+      "dir": "rtl"
+    },
+    {
+      "language": "Uyghur",
+      "code": "ug",
+      "text": "مەن سىزنى ياخشى كۆرىمەن سومپرىتى",
+      "script": "Arabic",
+      "dir": "rtl"
+    },
+    {
+      "language": "Marathi",
+      "code": "mr",
+      "text": "सम्प्रीति, मी तुझ्यावर प्रेम करतो",
+      "script": "Devanagari"
+    },
+    {
+      "language": "Nepali",
+      "code": "ne",
+      "text": "सम्प्रीति, म तिमीलाई माया गर्छु",
+      "script": "Devanagari"
+    },
+    {
+      "language": "Punjabi",
+      "code": "pa",
+      "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ ਸੰਪ੍ਰੀਤੀ",
+      "script": "Gurmukhi"
+    },
+    {
+      "language": "Gujarati",
+      "code": "gu",
+      "text": "હું તને પ્રેમ કરું છું સમ્પ્રીતિ",
+      "script": "Gujarati"
+    },
+    {
+      "language": "Odia",
+      "code": "or",
+      "text": "ମୁଁ ତୁମକୁ ଭଲ ପାଏ ସମ୍ପ୍ରୀତି",
+      "script": "Oriya"
+    },
+    {
+      "language": "Assamese",
+      "code": "as",
+      "text": "মই তোমাক ভাল পাওঁ সম্প্ৰীতি",
+      "script": "Bengali"
+    },
+    {
+      "language": "Tamil",
+      "code": "ta",
+      "text": "நான் உன்னை காதலிக்கிறேன் சம்ப்ரீதி",
+      "script": "Tamil"
+    },
+    {
+      "language": "Telugu",
+      "code": "te",
+      "text": "నేను నిన్ను ప్రేమిస్తున్నాను సంప్రీతి",
+      "script": "Telugu"
+    },
+    {
+      "language": "Kannada",
+      "code": "kn",
+      "text": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ ಸಂಪ್ರೀತಿ",
+      "script": "Kannada"
+    },
+    {
+      "language": "Malayalam",
+      "code": "ml",
+      "text": "ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു സമ്പ്രീതി",
+      "script": "Malayalam"
+    },
+    {
+      "language": "Sinhala",
+      "code": "si",
+      "text": "සම්ප්රීති, මම ඔයාට ආදරෙයි",
+      "script": "Sinhala"
+    },
+    {
+      "language": "Tibetan",
+      "code": "bo",
+      "text": "སོམ་པྲི་ཏི། ང་ཁྱེད་རང་ལ་དགའ་པོ་ཡོད།",
+      "script": "Tibetan"
+    },
+    {
+      "language": "Lao",
+      "code": "lo",
+      "text": "ຂ້ອຍຮັກເຈົ້າ ສົມພຣິຕີ",
+      "script": "Lao"
+    },
+    {
+      "language": "Khmer",
+      "code": "km",
+      "text": "ខ្ញុំស្រឡាញ់អ្នក សំព្រីទី",
+      "script": "Khmer"
+    },
+    {
+      "language": "Burmese",
+      "code": "my",
+      "text": "ဆွန်ပရီတီ ငါမင်းကိုချစ်တယ်",
+      "script": "Myanmar"
+    },
+    {
+      "language": "Vietnamese",
+      "code": "vi",
+      "text": "Anh yêu em, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Indonesian",
+      "code": "id",
+      "text": "Aku cinta kamu, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Malay",
+      "code": "ms",
+      "text": "Saya cintakan awak, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Filipino",
+      "code": "fil",
+      "text": "Mahal kita, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Cebuano",
+      "code": "ceb",
+      "text": "Gihigugma tika, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Hiligaynon",
+      "code": "hil",
+      "text": "Ginahigugma ta ikaw, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Ilocano",
+      "code": "ilo",
+      "text": "Ay-ayatenka, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Javanese",
+      "code": "jv",
+      "text": "Aku tresna marang kowé, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Sundanese",
+      "code": "su",
+      "text": "Abdi bogoh ka anjeun, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Hmong",
+      "code": "hmn",
+      "text": "Kuv hlub koj, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Tetum",
+      "code": "tet",
+      "text": "Ha'u hadomi o, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Tok Pisin",
+      "code": "tpi",
+      "text": "Mi laikim yu tumas, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Hawaiian",
+      "code": "haw",
+      "text": "Aloha au iā ʻoe, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Māori",
+      "code": "mi",
+      "text": "Aroha ahau ki a koe, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Samoan",
+      "code": "sm",
+      "text": "Ou te alofa ia te oe, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Tongan",
+      "code": "to",
+      "text": "ʻOku ou ʻofa ʻiate koe, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Tahitian",
+      "code": "ty",
+      "text": "Ua here au ia oe, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Fijian",
+      "code": "fj",
+      "text": "Au domoni iko, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Malagasy",
+      "code": "mg",
+      "text": "Tiako ianao, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Swahili",
+      "code": "sw",
+      "text": "Nakupenda, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Amharic",
+      "code": "am",
+      "text": "ሶምፕሪቲ፣ እወድሃለሁ",
+      "script": "Ethiopic"
+    },
+    {
+      "language": "Somali",
+      "code": "so",
+      "text": "Waan ku jeclahay, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Oromo",
+      "code": "om",
+      "text": "Sin jaalladha, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Yoruba",
+      "code": "yo",
+      "text": "Mo nífẹ̀ẹ́ rẹ, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Igbo",
+      "code": "ig",
+      "text": "A hụrụ m gị n'anya, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Hausa",
+      "code": "ha",
+      "text": "Ina son ka, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Twi",
+      "code": "tw",
+      "text": "Me dɔ wo, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Ewe",
+      "code": "ee",
+      "text": "Melɔ̃ wò, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Bambara",
+      "code": "bm",
+      "text": "N b'i fɛ, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Wolof",
+      "code": "wo",
+      "text": "Dama la nob, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Lingala",
+      "code": "ln",
+      "text": "Nalingi yo, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Kinyarwanda",
+      "code": "rw",
+      "text": "Ndagukunda, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Luganda",
+      "code": "lg",
+      "text": "Nkwagala, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Kikuyu",
+      "code": "ki",
+      "text": "Nĩngwendete, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Chichewa",
+      "code": "ny",
+      "text": "Ndimakukonda, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Shona",
+      "code": "sn",
+      "text": "Ndinokuda, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Zulu",
+      "code": "zu",
+      "text": "Ngiyakuthanda, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Xhosa",
+      "code": "xh",
+      "text": "Ndiyakuthanda, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Sesotho",
+      "code": "st",
+      "text": "Ke a o rata, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Setswana",
+      "code": "tn",
+      "text": "Ke a go rata, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Afrikaans",
+      "code": "af",
+      "text": "Ek het jou lief, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Haitian Creole",
+      "code": "ht",
+      "text": "Mwen renmen ou, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Quechua",
+      "code": "qu",
+      "text": "Munakuyki, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Guaraní",
+      "code": "gn",
+      "text": "Rohayhu, Somprity",
+      "script": "Latin"
+    },
+    {
+      "language": "Cherokee",
+      "code": "chr",
+      "text": "ᎬᎨᏳᎢ, Somprity",
+      "script": "Cherokee"
+    }
+  ]
+}
